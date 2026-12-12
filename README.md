@@ -1,6 +1,6 @@
 [![Typing header](https://gitshine.com/typing?lines=Hi,+I%27m+Mahip+Helekar!+%F0%9F%91%8B;A+passionate+software+engineer+from+Goa,+India.&theme=night)](https://gitshine.com/widgets)
 
-[![Profile views of MaHeapify](https://gitshine.com/views/MaHeapify?style=badge&theme=night)](https://gitshine.com/widgets)
+[![Profile views of MaHeapify](https://gitshine.com/views/MaHeapify?theme=night)](https://gitshine.com/widgets)
 
 - 🔭 I'm working on exploring new technologies, sharpening my skills, and working on personal projects to turn ideas into reality.
 - 🌱 I'm learning Unity, exploring computer science concepts, and expanding my knowledge of software development.
@@ -13,9 +13,17 @@
 
 ## My GitHub:
 
-[![MaHeapify's GitHub stats](https://gitshine.com/card/MaHeapify?theme=night&layout=compact)](https://gitshine.com/stats/MaHeapify)
+<p><a href="https://gitshine.com/stats/MaHeapify"><img src="https://gitshine.com/card/MaHeapify?layout=compact&theme=night" width="49%" alt="MaHeapify's GitHub compact card"></a> <a href="https://gitshine.com/stats/MaHeapify"><img src="https://gitshine.com/card/MaHeapify?layout=languages&theme=night" width="49%" alt="MaHeapify's GitHub languages card"></a></p>
+
+[![MaHeapify's contribution snake](https://gitshine.com/card/MaHeapify?theme=night&layout=snake)](https://gitshine.com/stats/MaHeapify)
+
+<p><a href="https://gitshine.com/stats/MaHeapify"><img src="https://gitshine.com/card/MaHeapify?layout=week&theme=night" width="49%" alt="MaHeapify's GitHub week card"></a> <a href="https://gitshine.com/stats/MaHeapify"><img src="https://gitshine.com/card/MaHeapify?layout=repos&theme=night" width="49%" alt="MaHeapify's GitHub repos card"></a></p>
 
 [![MaHeapify's GitHub badges](https://gitshine.com/badges/MaHeapify?theme=night)](https://gitshine.com/stats/MaHeapify#badges)
+
+## Quote of the day:
+
+[![Quote of the day](https://gitshine.com/quote?theme=night)](https://gitshine.com/widgets)
 
 ## Find me:
 
